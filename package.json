@@ -1,0 +1,10 @@
+{
+  "name": "pixel-art-grid-fixer",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "bin": { "pixel-art-grid-fixer": "bin/pixel-art-grid-fixer.mjs" },
+  "scripts": { "test": "node --test test/grid.test.mjs" },
+  "files": ["bin", "src", "test", "README.md", "LICENSE"]
+}
