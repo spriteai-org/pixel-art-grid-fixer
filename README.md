@@ -2,7 +2,7 @@
 
 A lightweight, MIT-licensed CLI utility that cleans up AI-generated or upscaled pixel art locally in one command: it **strips baked-in fake PNG gray/white checkerboard backgrounds**, **auto-detects the underlying art pixel grid period and offset**, **snaps blurry anti-aliased "mixels" down to a crisp 1× integer pixel grid**, and optionally **quantizes colors to a compact retro palette**.
 
-Built and maintained by **[SpriteAI.io](https://spriteai.io/pixel-editor)** (independent from `sprite-ai.art` and `spriteai.art`).
+Built and maintained by **[SpriteAI.io](https://spriteai.io/pixel-editor)**.
 
 ---
 
